@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecos da Mente - O que os pensamentos falam e não olhamos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Tela de Carregamento -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-spinner"></div>
+        <p>Carregando reflexões...</p>
+    </div>
+
+    <!-- Container principal com todas as telas -->
+    <main class="screens-container">
+        <!-- TELA 1: Capa -->
+        <section id="screen1" class="screen active" data-screen="1">
+            <div class="floating-books"></div>
+            <div class="screen-content cover-section">
+                <div class="cover-content">
+                    <h1 class="cover-title">Ecos da Mente</h1>
+                    <h2 class="cover-subtitle">O que os pensamentos falam e não olhamos</h2>
+                    <p class="cover-quote">"Às vezes, nossa mente nos destrói, e nos impede de olhar diante dos olhos"</p>
+                    <button class="start-button start-navigation">Começar leitura</button>
+                </div>
+                <div class="nav-arrows">
+                    <button class="nav-arrow next-arrow" onclick="navigateTo(2)">
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- TELA 2: Menu de Capítulos -->
+        <section id="screen2" class="screen" data-screen="2">
+            <div class="screen-content chapters-menu">
+                <div class="menu-header">
+                    <h2 class="menu-title">Índice de Emoções e Pensamentos</h2>
+                    <div class="decoration-line"></div>
+                </div>
+                <ul class="chapter-list">
+                    <li><button class="chapter-link" onclick="navigateTo(3)"><span>Capítulo 1: Grande Risco</span><i class="fas fa-book-open"></i></button></li>
+                    <li><button class="chapter-link" onclick="navigateTo(4)"><span>Capítulo 2: Ombro Companheiro</span><i class="fas fa-book-open"></i></button></li>
+                    <li><button class="chapter-link" onclick="navigateTo(5)"><span>Capítulo 3: Pessoas são Decepcionantes</span><i class="fas fa-book-open"></i></button></li>
+                    <li><button class="chapter-link" onclick="navigateTo(6)"><span>Capítulo 4: Entrelaço</span><i class="fas fa-book-open"></i></button></li>
+                    <li><button class="chapter-link" onclick="navigateTo(7)"><span>Capítulo 5: Invisível Necessário</span><i class="fas fa-book-open"></i></button></li>
+                    <li><button class="chapter-link" onclick="navigateTo(8)"><span>Capítulo 6: Em breve</span><i class="fas fa-book-open"></i></button></li>
+                    <li><button class="chapter-link" onclick="navigateTo(9)"><span>Capítulo 7: Em breve</span><i class="fas fa-book-open"></i></button></li>
+                    <li><button class="chapter-link" onclick="navigateTo(10)"><span>Capítulo 8: Em breve</span><i class="fas fa-book-open"></i></button></li>
+                    <li><button class="chapter-link" onclick="navigateTo(11)"><span>Capítulo 9: Em breve</span><i class="fas fa-book-open"></i></button></li>
+                    <li><button class="chapter-link" onclick="navigateTo(12)"><span>Capítulo 10: Em breve</span><i class="fas fa-book-open"></i></button></li>
+                    <li><button class="chapter-link" onclick="navigateTo(13)"><span>Epílogo: Sobre o Autor</span><i class="fas fa-feather-alt"></i></button></li>
+                </ul>
+                <div class="nav-arrows">
+                    <button class="nav-arrow prev-arrow" onclick="navigateTo(1)">
+                        <i class="fas fa-chevron-up"></i>
+                    </button>
+                    <button class="nav-arrow next-arrow" onclick="navigateTo(3)">
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- TELAS DOS CAPÍTULOS 3-12 -->
+        <!-- TELA 3: Capítulo 1 -->
+        <section id="screen3" class="screen" data-screen="3">
+            <div class="screen-content chapter-section">
+                <div class="chapter-header">
+                    <h3 class="chapter-title">Capítulo 1: Grande Risco</h3>
+                    <div class="chapter-decoration"></div>
+                </div>
+                <div class="chapter-content">
+                    <p>O tempo é uma coisa de louco, não? Passa correndo, sem freio, sem pausa, sem olhar pra trás. E a gente aqui… sempre achando que tem tempo de sobra. Fico pensando em quantas coisas deixamos de fazer por medo. Medo de dar errado, de não ser correspondido, de se arrepender. A gente trava tanto antes de viver que, quando vê, já passou a hora. E tudo que podia ser vira só uma lembrança do que não foi. A vida é curta demais pra ficar se perguntando o tempo todo se deve ou não fazer algo. Às vezes, pensar demais é o que nos impede de viver de verdade.</p>
+                    <p>Enquanto a gente fica analisando, calculando, esperando o momento certo… o momento simplesmente vai embora. E aí, vem o arrependimento. Mas nessa vida não há tempo pra isso. Se for pra se arrepender, que seja do que tentou. Do que viveu, mesmo que tenha doído. Porque viver é isso, se jogar, cair, levantar e seguir. Sempre olhando pra frente, mas nunca esquecendo do que ficou lá atrás. O passado ensina, mas é o presente que faz a gente respirar.</p>
+                    <p>Então aproveita. Desfruta da vida com tudo que ela tem pra oferecer. Ria alto, dance sozinho, tome chuva sem reclamar. Se apaixone, mesmo que doa. Ame, mesmo sem garantia. Diga o que sente, mesmo sem saber a resposta. A vida é feita desses momentos que parecem bobos, mas que lá na frente vão fazer falta. Não viva pela metade.</p>
+                    <p>Não segure palavras, não esconda sorrisos, não adie encontros. O amanhã é uma promessa que ninguém pode garantir. E o hoje é o único tempo que realmente existe. Porque, no fim das contas, o que mais pesa não são os erros são as chances que a gente deixou escapar. O abraço que não deu. A mensagem que não mandou. A pessoa que amou em silêncio. O sonho que ficou guardado.</p>
+                    <p>Se for pra errar, erra tentando. Se for pra cair, que seja por ter ido longe demais, não por ter ficado parado. Porque se tem uma coisa que o tempo não devolve, é o que a gente teve medo de viver. Então vai. Vai com medo mesmo. Vai com o coração batendo forte, com a alma tremendo. Mas vai. Antes que o tempo vá primeiro.</p>
+                    <p class="chapter-ending">~ Cardoso Milton</p>
+                </div>
+                <div class="nav-arrows">
+                    <button class="nav-arrow prev-arrow" onclick="navigateTo(2)">
+                        <i class="fas fa-chevron-up"></i>
+                    </button>
+                    <button class="nav-arrow next-arrow" onclick="navigateTo(4)">
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- TELA 4: Capítulo 2 -->
+        <section id="screen4" class="screen" data-screen="4">
+            <div class="screen-content chapter-section">
+                <div class="chapter-header">
+                    <h3 class="chapter-title">Capítulo 2: Ombro Companheiro</h3>
+                    <div class="chapter-decoration"></div>
+                </div>
+                <div class="chapter-content">
+                    <p>Uma amizade verdadeira é tão rara quanto a gente imagina. Quando você encontra alguém assim, que realmente te entende, que compartilha não só os momentos bons, mas também os difíceis, essa amizade se transforma em algo muito maior, vocês se tornam irmãos de outras mães.</p>
+                    <p>E o mais incrível é que essa conexão pode surgir tanto com alguém que você acabou de conhecer quanto com uma pessoa que está na sua vida há anos. O que realmente importa não é o tempo que passaram juntos, mas a energia que vocês transmitem um para o outro toda vez que se encontram.</p>
+                    <p>Numa amizade verdadeira, nunca falta um sorriso. É aquele tipo de relação que traz leveza, conforto e segurança, porque você sabe que pode ser você mesmo, sem máscaras, sem medo de julgamentos. É rir das coisas bobas, compartilhar histórias, dividir sonhos e até planos malucos, sabendo que tem alguém ali para apoiar e celebrar cada conquista.</p>
+                    <p>Mas amizade verdadeira vai além dos momentos felizes. Ela se mostra ainda mais nos dias difíceis, quando a vida pesa e a tristeza aparece. Não é justo dividir só a alegria, enquanto um chora sozinho.</p>
+                    <p>Nesses momentos, um amigo verdadeiro é aquele que segura sua mão, que oferece um ombro, que escuta sem julgar e que ajuda a carregar o peso que parece impossível de suportar. Essa presença faz toda a diferença, porque não importa o que aconteça, você sabe que não está sozinho.</p>
+                    <p>E mesmo que o tempo e a distância tentem separar vocês, essa amizade não se perde. O laço é tão forte que sempre encontra uma maneira de se manter vivo. Vocês podem passar meses, até anos sem se ver, mas quando se reencontram, é como se o tempo não tivesse passado.</p>
+                    <p>As conversas fluem, as risadas voltam, e aquela sensação de pertencimento renasce como se nunca tivesse ido embora. É nesse momento que você percebe, não tem só um amigo ao seu lado, mas um irmão de outra família. Alguém que estará ali para a vida toda, independente das mudanças, dos desafios ou das fases da vida. Essa amizade verdadeira é um tesouro raro, um presente que merece ser valorizada e cuidada todos os dias.</p>
+                    <p class="chapter-ending">~ Cardoso Milton</p>
+                </div>
+                <div class="nav-arrows">
+                    <button class="nav-arrow prev-arrow" onclick="navigateTo(3)">
+                        <i class="fas fa-chevron-up"></i>
+                    </button>
+                    <button class="nav-arrow next-arrow" onclick="navigateTo(5)">
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- TELA 5: Capítulo 3 -->
+        <section id="screen5" class="screen" data-screen="5">
+            <div class="screen-content chapter-section">
+                <div class="chapter-header">
+                    <h3 class="chapter-title">Capítulo 3: Pessoas são Decepcionantes</h3>
+                    <div class="chapter-decoration"></div>
+                </div>
+                <div class="chapter-content">
+                    <p>As pessoas são decepcionantes. Não porque sejam totalmente ruins, mas porque quase nunca são como parecem ser. Elas prometem, demonstram, falam bonito e fazem a gente acreditar que, dessa vez, é diferente. E a gente acredita. Confia. Abaixa a guarda. É aí que a decepção nasce.</p>
+                    <p>O mais difícil é aceitar que, muitas vezes, você não errou em sentir. Não foi exagero, não foi carência, não foi ilusão criada do nada. As atitudes estavam ali, as palavras também. Tudo parecia claro, firme, verdadeiro. Você apenas respondeu ao que recebeu. Mesmo assim, em algum momento, a pessoa muda, se afasta ou simplesmente mostra quem sempre foi, e isso quebra algo por dentro.</p>
+                    <p>As pessoas decepcionam porque não sustentam o que constroem. Criam expectativas nos outros sem perceber o peso disso. Dizem que se importam, que ficam, que estão ali, mas na primeira dificuldade recuam. E quem fica com os cacos é sempre quem sentiu de verdade, quem levou a sério, quem não soube amar pela metade.</p>
+                    <p>Quando a decepção vem de alguém distante, ela dói menos. Você até se recupera rápido, porque já não esperava muito. Mas quando vem de alguém especial, alguém que você colocou no coração, é diferente. É um choque silencioso. Você revive conversas, momentos, promessas, tentando entender onde tudo se perdeu.</p>
+                    <p>E muitas vezes não se perdeu — apenas nunca foi tão sólido quanto parecia. Ainda assim, você acaba perdoando. Não porque esqueceu, mas porque o seu coração prefere a paz ao rancor. O problema é que pessoas boas costumam pagar caro por isso.</p>
+                    <p>Elas continuam dando valor a quem não sabe cuidar, insistem onde não há reciprocidade e aprendem da forma mais dura que nem todo mundo sente como elas. No fim, a decepção ensina, mesmo machucando. Ensina a observar mais, a confiar com mais cuidado e a entender que nem todo afeto é verdadeiro.</p>
+                    <p>As pessoas são decepcionantes, sim, mas isso não te torna fraco. Mostra apenas que você sentiu de verdade — e isso, apesar de tudo, ainda é algo bonito.</p>
+                    <p class="chapter-ending">~ Cardoso Milton</p>
+                </div>
+                <div class="nav-arrows">
+                    <button class="nav-arrow prev-arrow" onclick="navigateTo(4)">
+                        <i class="fas fa-chevron-up"></i>
+                    </button>
+                    <button class="nav-arrow next-arrow" onclick="navigateTo(6)">
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- TELA 6: Capítulo 4 -->
+        <section id="screen6" class="screen" data-screen="6">
+            <div class="screen-content chapter-section">
+                <div class="chapter-header">
+                    <h3 class="chapter-title">Capítulo 4: Entrelaço</h3>
+                    <div class="chapter-decoration"></div>
+                </div>
+                <div class="chapter-content">
+                    <p>Se apaixonar é uma coisa doida, né? Você só pensa na pessoa do começo do dia até o fim da noite. Fica imaginando como seriam as coisas se ela estivesse ao seu lado, como companheira, como sua parceira. Às vezes você até sorri do nada só por lembrar de um detalhe bobo, uma conversa simples, ou um olhar que ficou na memória.</p>
+                    <p>E acaba que se apaixonar é como ficar preso àquela pessoa, mas de um jeito bom. É como se tudo nela te chamasse, te acalmasse e te fizesse querer estar perto. E quando esse amor é recíproco, fica ainda mais bonito, porque os dois vão querer fazer dar certo, os dois vão querer a companhia um do outro e os dois vão estar dispostos a enfrentar tudo por aquele amor.</p>
+                    <p>É nesses momentos que a gente percebe que o amor verdadeiro não é perfeito, mas é leve, é sincero e cheio de vontade. Por outro lado, se esse sentimento não for correspondido, ou seja, se não for recíproco, uma das pessoas acaba sofrendo. E aí vêm as dúvidas: por que será que ela não sente o mesmo por mim? Será que eu sou insuficiente? Mas o que falta em mim? Por que esse sentimento só partiu de mim?</p>
+                    <p>Entre tantos outros pensamentos… E o pior é que essas perguntas ecoam na mente, tiram o sono e machucam em silêncio. E a verdade é que a gente não está errado por amar. Afinal, é o coração que escolhe quem a gente ama de verdade.</p>
+                    <p>Talvez a gente tenha errado ao escolher a pessoa errada para amar, mas sempre tem algo dentro de você que não te deixa esquecer aquela pessoa de jeito nenhum. Mesmo com todos os sinais de que ela não te quer da mesma forma que você quer ela, você ainda mantém confiança, com a esperança de que um dia possa viver tudo o que sempre quis ao lado dela.</p>
+                    <p>Você passa a ver coisas nela que talvez nem ela saiba que tem. E mesmo que isso nunca aconteça, você sabe que nunca vai conseguir amar ou se apaixonar por outra pessoa do mesmo jeito que foi com ela. Porque quando você ama de verdade, não é só uma fase ou uma atração, é uma conexão, uma energia que se instala dentro de você e, por mais que o tempo passe, aquilo ainda vive ali.</p>
+                    <p>Amar também é ser paciente e saber esperar o momento certo. É saber respeitar o tempo do outro e, acima de tudo, o seu próprio tempo. Manter a esperança naquilo que você acredita, mesmo que tudo ao redor pareça te dizer o contrário. E com o tempo você entende: amar não é sobre ter alguém do seu lado a qualquer custo, é sobre desejar o bem dela, e esperar que as coisas vão acontecer em breve.</p>
+                    <p class="chapter-ending">~ Cardoso Milton</p>
+                </div>
+                <div class="nav-arrows">
+                    <button class="nav-arrow prev-arrow" onclick="navigateTo(5)">
+                        <i class="fas fa-chevron-up"></i>
+                    </button>
+                    <button class="nav-arrow next-arrow" onclick="navigateTo(7)">
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- TELA 7: Capítulo 5 -->
+        <section id="screen7" class="screen" data-screen="7">
+            <div class="screen-content chapter-section">
+                <div class="chapter-header">
+                    <h3 class="chapter-title">Capítulo 5: Invisível Necessário</h3>
+                    <div class="chapter-decoration"></div>
+                </div>
+                <div class="chapter-content">
+                    <p>Ser ignorado por quem a gente gosta machuca de um jeito que não dá pra explicar com palavras. É como se você estivesse gritando bem alto por dentro, mas por fora parece que tá tudo bem, e ninguém percebe. Dói ainda mais quando você vê essa pessoa escolhendo alguém que só tá ali por interesse, por conveniência, por um momento.</p>
+                    <p>Enquanto isso, você continua firme, presente, oferecendo o melhor de si, mesmo sem receber nada em troca. O mais confuso de tudo é tentar entender como alguém pode preferir o que é raso, instável, passageiro… quando poderia ter o que é sincero, profundo e de verdade.</p>
+                    <p>Parece que hoje em dia ser verdadeiro virou algo raro, quase fora de moda. E aí quem sente de verdade acaba sendo colocado de lado, como se sentimento fosse algo descartável.</p>
+                    <p>É complicado ver a pessoa que você gosta se entregar a histórias vazias, enquanto você carrega dentro de si tudo aquilo que poderia ser inteiro, bonito e real. Mas, no fim das contas, quem perde não é você. Quem perde é quem deixa escapar aquilo que todo mundo procura, mas pouca gente tem coragem de valorizar: o amor de verdade.</p>
+                    <p class="chapter-ending">~ Cardoso Milton</p>
+                </div>
+                <div class="nav-arrows">
+                    <button class="nav-arrow prev-arrow" onclick="navigateTo(6)">
+                        <i class="fas fa-chevron-up"></i>
+                    </button>
+                    <button class="nav-arrow next-arrow" onclick="navigateTo(8)">
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- TELAS 8-12: Capítulos em breve -->
+        <!-- TELA 8: Capítulo 6 -->
+        <section id="screen8" class="screen" data-screen="8">
+            <div class="screen-content chapter-section">
+                <div class="chapter-header">
+                    <h3 class="chapter-title">Capítulo 6: Em breve</h3>
+                    <div class="chapter-decoration"></div>
+                </div>
+                <div class="chapter-content">
+                    <p>Novo capítulo em desenvolvimento. Em breve mais reflexões e pensamentos sobre a vida, amor e amizade.</p>
+                    <p>Volte em breve para conferir as novas histórias!</p>
+                    <p class="chapter-ending">~ Em breve ~</p>
+                </div>
+                <div class="nav-arrows">
+                    <button class="nav-arrow prev-arrow" onclick="navigateTo(7)">
+                        <i class="fas fa-chevron-up"></i>
+                    </button>
+                    <button class="nav-arrow next-arrow" onclick="navigateTo(9)">
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- TELA 9: Capítulo 7 -->
+        <section id="screen9" class="screen" data-screen="9">
+            <div class="screen-content chapter-section">
+                <div class="chapter-header">
+                    <h3 class="chapter-title">Capítulo 7: Em breve</h3>
+                    <div class="chapter-decoration"></div>
+                </div>
+                <div class="chapter-content">
+                    <p>Novo capítulo em desenvolvimento. Em breve mais reflexões e pensamentos sobre a vida, amor e amizade.</p>
+                    <p>Volte em breve para conferir as novas histórias!</p>
+                    <p class="chapter-ending">~ Em breve ~</p>
+                </div>
+                <div class="nav-arrows">
+                    <button class="nav-arrow prev-arrow" onclick="navigateTo(8)">
+                        <i class="fas fa-chevron-up"></i>
+                    </button>
+                    <button class="nav-arrow next-arrow" onclick="navigateTo(10)">
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- TELA 10: Capítulo 8 -->
+        <section id="screen10" class="screen" data-screen="10">
+            <div class="screen-content chapter-section">
+                <div class="chapter-header">
+                    <h3 class="chapter-title">Capítulo 8: Em breve</h3>
+                    <div class="chapter-decoration"></div>
+                </div>
+                <div class="chapter-content">
+                    <p>Novo capítulo em desenvolvimento. Em breve mais reflexões e pensamentos sobre a vida, amor e amizade.</p>
+                    <p>Volte em breve para conferir as novas histórias!</p>
+                    <p class="chapter-ending">~ Em breve ~</p>
+                </div>
+                <div class="nav-arrows">
+                    <button class="nav-arrow prev-arrow" onclick="navigateTo(9)">
+                        <i class="fas fa-chevron-up"></i>
+                    </button>
+                    <button class="nav-arrow next-arrow" onclick="navigateTo(11)">
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- TELA 11: Capítulo 9 -->
+        <section id="screen11" class="screen" data-screen="11">
+            <div class="screen-content chapter-section">
+                <div class="chapter-header">
+                    <h3 class="chapter-title">Capítulo 9: Em breve</h3>
+                    <div class="chapter-decoration"></div>
+                </div>
+                <div class="chapter-content">
+                    <p>Novo capítulo em desenvolvimento. Em breve mais reflexões e pensamentos sobre a vida, amor e amizade.</p>
+                    <p>Volte em breve para conferir as novas histórias!</p>
+                    <p class="chapter-ending">~ Em breve ~</p>
+                </div>
+                <div class="nav-arrows">
+                    <button class="nav-arrow prev-arrow" onclick="navigateTo(10)">
+                        <i class="fas fa-chevron-up"></i>
+                    </button>
+                    <button class="nav-arrow next-arrow" onclick="navigateTo(12)">
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- TELA 12: Capítulo 10 -->
+        <section id="screen12" class="screen" data-screen="12">
+            <div class="screen-content chapter-section">
+                <div class="chapter-header">
+                    <h3 class="chapter-title">Capítulo 10: Em breve</h3>
+                    <div class="chapter-decoration"></div>
+                </div>
+                <div class="chapter-content">
+                    <p>Novo capítulo em desenvolvimento. Em breve mais reflexões e pensamentos sobre a vida, amor e amizade.</p>
+                    <p>Volte em breve para conferir as novas histórias!</p>
+                    <p class="chapter-ending">~ Em breve ~</p>
+                </div>
+                <div class="nav-arrows">
+                    <button class="nav-arrow prev-arrow" onclick="navigateTo(11)">
+                        <i class="fas fa-chevron-up"></i>
+                    </button>
+                    <button class="nav-arrow next-arrow" onclick="navigateTo(13)">
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- TELA 13: Epílogo -->
+        <section id="screen13" class="screen" data-screen="13">
+            <div class="screen-content authors-section">
+                <div class="chapter-header">
+                    <h3 class="chapter-title">Epílogo: Sobre o Autor</h3>
+                    <div class="chapter-decoration"></div>
+                </div>
+                <div class="author-content">
+                    <div class="author-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-feather-alt"></i>
+                        </div>
+                    </div>
+                    <div class="author-bio">
+                        <p>Este livro nasceu da necessidade de dar voz aos sentimentos mais profundos que uma pessoa especial despertou em mim. Cada palavra é um fragmento da minha verdade, cada capítulo uma tentativa de capturar o indescritível.</p>
+                        <p>Escrever estas páginas foi tanto um processo catártico quanto uma declaração de amor - pela pessoa que inspirou cada linha, e pela jornada emocional que vivenciei. Se estas palavras ressoarem com você, leitor, então cumpriram seu propósito maior: conectar almas através da linguagem universal do coração.</p>
+                        <p class="signature">Com amor,</p>
+                        <p class="signature-name">Cardoso Milton</p>
+                    </div>
+                </div>
+                <div class="nav-arrows">
+                    <button class="nav-arrow prev-arrow" onclick="navigateTo(12)">
+                        <i class="fas fa-chevron-up"></i>
+                    </button>
+                    <button class="nav-arrow home-arrow" onclick="navigateTo(1)">
+                        <i class="fas fa-home"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Botão para menu rápido -->
+    <div class="quick-menu" id="quickMenu">
+        <button class="menu-toggle" onclick="toggleQuickMenu()">
+            <i class="fas fa-bars"></i>
+        </button>
+        <div class="menu-items">
+            <button onclick="navigateTo(1)"><i class="fas fa-home"></i> Capa</button>
+            <button onclick="navigateTo(2)"><i class="fas fa-list"></i> Índice</button>
+            <button onclick="navigateTo(13)"><i class="fas fa-user"></i> Autor</button>
+        </div>
+    </div>
+
+    <script>
+        // Navegação entre telas
+        function navigateTo(screenNumber) {
+            // Esconder todas as telas
+            const screens = document.querySelectorAll('.screen');
+            screens.forEach(screen => {
+                screen.classList.remove('active');
+            });
+            
+            // Mostrar a tela desejada
+            const targetScreen = document.getElementById(`screen${screenNumber}`);
+            if (targetScreen) {
+                targetScreen.classList.add('active');
+                // Rolar para o topo da tela
+                targetScreen.scrollTop = 0;
+            }
+            
+            // Atualizar URL hash
+            window.location.hash = `screen${screenNumber}`;
+            
+            // Fechar menu rápido se aberto
+            const quickMenu = document.getElementById('quickMenu');
+            quickMenu.classList.remove('open');
+        }
+
+        // Menu rápido
+        function toggleQuickMenu() {
+            const quickMenu = document.getElementById('quickMenu');
+            quickMenu.classList.toggle('open');
+        }
+
+        // Navegação por teclado
+        document.addEventListener('keydown', function(e) {
+            const activeScreen = document.querySelector('.screen.active');
+            if (!activeScreen) return;
+            
+            const currentScreen = parseInt(activeScreen.dataset.screen);
+            
+            if (e.key === 'ArrowDown' || e.key === 'PageDown') {
+                e.preventDefault();
+                if (currentScreen < 13) navigateTo(currentScreen + 1);
+            } else if (e.key === 'ArrowUp' || e.key === 'PageUp') {
+                e.preventDefault();
+                if (currentScreen > 1) navigateTo(currentScreen - 1);
+            } else if (e.key === 'Home') {
+                e.preventDefault();
+                navigateTo(1);
+            } else if (e.key === 'End') {
+                e.preventDefault();
+                navigateTo(13);
+            }
+        });
+
+        // Swipe para navegação em mobile
+        let touchStartY = 0;
+        let touchEndY = 0;
+
+        document.addEventListener('touchstart', function(e) {
+            touchStartY = e.changedTouches[0].screenY;
+        });
+
+        document.addEventListener('touchend', function(e) {
+            touchEndY = e.changedTouches[0].screenY;
+            handleSwipe();
+        });
+
+        function handleSwipe() {
+            const swipeThreshold = 50;
+            const swipeDistance = touchStartY - touchEndY;
+            const activeScreen = document.querySelector('.screen.active');
+            const currentScreen = parseInt(activeScreen.dataset.screen);
+            
+            if (Math.abs(swipeDistance) > swipeThreshold) {
+                if (swipeDistance > 0 && currentScreen < 13) {
+                    // Swipe para cima - próxima tela
+                    navigateTo(currentScreen + 1);
+                } else if (swipeDistance < 0 && currentScreen > 1) {
+                    // Swipe para baixo - tela anterior
+                    navigateTo(currentScreen - 1);
+                }
+            }
+        }
+
+        // Carregar tela baseada no hash da URL
+        function loadScreenFromHash() {
+            const hash = window.location.hash;
+            if (hash) {
+                const screenNumber = hash.replace('#screen', '');
+                if (screenNumber && !isNaN(screenNumber)) {
+                    navigateTo(parseInt(screenNumber));
+                    return;
+                }
+            }
+            // Padrão: primeira tela
+            navigateTo(1);
+        }
+
+        // Inicialização
+        document.addEventListener('DOMContentLoaded', function() {
+            // Esconder tela de carregamento
+            setTimeout(function() {
+                document.getElementById('loadingScreen').classList.add('hidden');
+                setTimeout(function() {
+                    document.getElementById('loadingScreen').style.display = 'none';
+                }, 1000);
+            }, 1500);
+
+            // Carregar tela inicial
+            loadScreenFromHash();
+
+            // Botão "Começar leitura"
+            document.querySelector('.start-navigation').addEventListener('click', function() {
+                navigateTo(2);
+            });
+
+            // Criar livros flutuantes
+            function createFloatingBooks() {
+                const booksContainer = document.querySelector('.floating-books');
+                if (!booksContainer) return;
+                
+                const numberOfBooks = 8;
+                const bookIcons = ['fa-book', 'fa-book-open', 'fa-feather-alt', 'fa-pen-fancy', 'fa-scroll', 'fa-bookmark'];
+                
+                for (let i = 0; i < numberOfBooks; i++) {
+                    const book = document.createElement('div');
+                    const randomIcon = bookIcons[Math.floor(Math.random() * bookIcons.length)];
+                    book.innerHTML = `<i class="fas ${randomIcon}"></i>`;
+                    book.classList.add('floating-book');
+                    
+                    book.style.left = Math.random() * 100 + 'vw';
+                    book.style.animationDuration = (Math.random() * 8 + 8) + 's';
+                    book.style.opacity = Math.random() * 0.3 + 0.1;
+                    book.style.fontSize = (Math.random() * 15 + 10) + 'px';
+                    book.style.animationDelay = Math.random() * 5 + 's';
+                    book.style.color = `rgba(${Math.floor(Math.random() * 100 + 155)}, ${Math.floor(Math.random() * 100 + 155)}, ${Math.floor(Math.random() * 100 + 155)}, 0.7)`;
+                    
+                    booksContainer.appendChild(book);
+                }
+            }
+            
+            createFloatingBooks();
+        });
+
+        // Atualizar hash quando navegar
+        window.addEventListener('hashchange', loadScreenFromHash);
+    </script>
+</body>
+</html>
